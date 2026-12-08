@@ -11,10 +11,6 @@ Middle-earth companion apps aloud with a natural voice. Windows 10/11.*
 
 ## Como funciona
 
-[![Vídeo de demonstração](https://img.youtube.com/vi/ThmzyHfFC8I/hqdefault.jpg)](https://youtu.be/ThmzyHfFC8I)
-
-*(vídeo da versão anterior; o da versão 2 entra em breve)*
-
 - **Não é um mod**: o jogo não é alterado. O tts4mom só olha a tela, como você.
 - **Um toque**: aperte **F8** quando aparecer um texto, ou ligue a **leitura automática**
   (**F11**) e ele narra sozinho cada texto novo.
