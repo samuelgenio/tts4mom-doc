@@ -2,7 +2,7 @@
 
 ## 1. Baixar
 
-Na página de [versões (releases)](https://github.com/samuelgenio/tts4mom/releases), baixe
+Na página de [versões (releases)](https://github.com/samuelgenio/tts4mom-doc/releases), baixe
 o arquivo **`tts4mom-<versão>-setup.exe`** (cerca de 65 MB).
 
 ## 2. Instalar
@@ -99,7 +99,7 @@ Sem internet, o tts4mom usa uma **voz offline**, se você tiver baixado alguma. 
 
 Em **Atalhos e configurações → Exportar diagnóstico**, o app gera um `.zip` com o log, a
 configuração e as últimas capturas. Anexe esse arquivo numa
-[issue](https://github.com/samuelgenio/tts4mom/issues).
+[issue](https://github.com/samuelgenio/tts4mom-doc/issues).
 
 ## 6. Desinstalar
 

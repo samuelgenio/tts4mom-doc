@@ -21,7 +21,7 @@ Middle-earth companion apps aloud with a natural voice. Windows 10/11.*
 ## Instalação
 
 1. Baixe o instalador `tts4mom-…-setup.exe` na página de
-   [**versões (releases)**](https://github.com/samuelgenio/tts4mom/releases).
+   [**versões (releases)**](https://github.com/samuelgenio/tts4mom-doc/releases).
 2. Abra o instalador. Ele **não pede senha de administrador**.
    - Se o Windows mostrar *"O Windows protegeu o computador"* (SmartScreen), clique em
      **Mais informações → Executar assim mesmo**. O aviso aparece porque o app ainda não tem
@@ -71,7 +71,7 @@ Use **Ouvir prévia** para testar antes de clicar em **Usar esta voz**.
 
 ## Problemas e sugestões
 
-Abra uma [issue](https://github.com/samuelgenio/tts4mom/issues). Ajuda muito anexar o
+Abra uma [issue](https://github.com/samuelgenio/tts4mom-doc/issues). Ajuda muito anexar o
 arquivo de **Atalhos e configurações → Exportar diagnóstico**.
 
 ## Me pague um café
