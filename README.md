@@ -74,8 +74,6 @@ Use **Ouvir prévia** para testar antes de clicar em **Usar esta voz**.
 Abra uma [issue](https://github.com/samuelgenio/tts4mom/issues). Ajuda muito anexar o
 arquivo de **Atalhos e configurações → Exportar diagnóstico**.
 
-Código-fonte: [samuelgenio/tts4mom](https://github.com/samuelgenio/tts4mom).
-
 ## Me pague um café
 
 Gostou? [Apoie o projeto no Ko-fi](https://ko-fi.com/samuelgenio).
